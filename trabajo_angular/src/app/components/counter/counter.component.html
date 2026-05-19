@@ -1,0 +1,11 @@
+<div class="contenedor">
+  <div class="cuadro" [style.background-color]="colorActual"></div>
+  <p class="nombre-color">{{ nombreColor }}</p>
+  <div class="botones">
+    <app-counter-button
+      *ngFor="let color of colores"
+      [nombre]="color.nombre"
+      (colorSeleccionado)="cambiarColor(color.nombre, color.valor)">
+    </app-counter-button>
+  </div>
+</div>
